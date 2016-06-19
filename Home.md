@@ -1,2 +1,4 @@
 Welcome to the lwp_theme wiki!
-`var a = 5;`
+```javascript
+var a = 5;
+```
