@@ -4,3 +4,6 @@
 
 ### Полезное
 * TODO
+
+### Общие выводы
+* [Posts and Pages](https://github.com/oliegjio/lwp_theme/wiki/Posts-and-Pages)
